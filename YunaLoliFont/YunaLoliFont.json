@@ -1,0 +1,11 @@
+{
+  "id": "YunaLoliFont",
+  "name": "【Yuna】Loli体字体",
+  "author": "YunaNexus",
+  "description": "将游戏大部分的文字更改为可爱的萝莉体",
+  "version": "v1.0.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
